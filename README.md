@@ -1,0 +1,19 @@
+# 100 Days of C++ Practice
+
+Welcome to my **100 Days of C++** challenge repository! 
+
+This project documents my journey of coding in C++ consistently every day for 100 days. It covers core C++ concepts, memory management, object-oriented programming (OOP), data structures, Standard Template Library (STL), and basic algorithms.
+
+## Repository Roadmap
+- **Days 1–10**: C++ Basics (Input/Output, Variables, Operators, Conditionals)
+- **Days 11–20**: Control Flow & Loops (for, while, nested loops)
+- **Days 21–30**: Functions, Scope, and Recursion
+- **Days 31–45**: Arrays, Pointers, References, and Strings
+- **Days 46–55**: Dynamic Memory Management (
+ew/delete, vectors)
+- **Days 56–70**: Object-Oriented Programming (OOP) (Classes, Encapsulation, Inheritance)
+- **Days 71–85**: Advanced OOP (Polymorphism, Virtual Functions, Abstract Classes)
+- **Days 86–95**: STL Containers & Algorithms (Vectors, Lists, Maps, Sorting)
+- **Days 96–100**: File I/O, Templates, and Generic Programming
+
+---
