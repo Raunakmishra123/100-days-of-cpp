@@ -17,3 +17,5 @@ ew/delete, vectors)
 - **Days 96–100**: File I/O, Templates, and Generic Programming
 
 ---
+
+- Day 2: Completed study of Variables.
