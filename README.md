@@ -19,3 +19,5 @@ ew/delete, vectors)
 ---
 
 - Day 2: Completed study of Variables.
+
+- Day 5: Completed study of SwitchCase.
