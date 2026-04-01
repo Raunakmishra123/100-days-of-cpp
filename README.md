@@ -23,3 +23,5 @@ ew/delete, vectors)
 - Day 5: Completed study of SwitchCase.
 
 - Day 9: Completed study of TernaryOperator.
+
+- Day 10: Completed study of Precedence.
