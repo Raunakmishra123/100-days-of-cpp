@@ -25,3 +25,5 @@ ew/delete, vectors)
 - Day 9: Completed study of TernaryOperator.
 
 - Day 10: Completed study of Precedence.
+
+- Day 13: Completed study of DoWhileLoop.
