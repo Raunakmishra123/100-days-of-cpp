@@ -27,3 +27,5 @@ ew/delete, vectors)
 - Day 10: Completed study of Precedence.
 
 - Day 13: Completed study of DoWhileLoop.
+
+- Day 16: Completed study of InfiniteLoopGaps.
