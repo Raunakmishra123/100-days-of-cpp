@@ -29,3 +29,5 @@ ew/delete, vectors)
 - Day 13: Completed study of DoWhileLoop.
 
 - Day 16: Completed study of InfiniteLoopGaps.
+
+- Day 25: Completed study of DefaultParameters.
