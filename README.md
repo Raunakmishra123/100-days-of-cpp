@@ -31,3 +31,5 @@ ew/delete, vectors)
 - Day 16: Completed study of InfiniteLoopGaps.
 
 - Day 25: Completed study of DefaultParameters.
+
+- Day 33: Completed study of PointersBasic.
