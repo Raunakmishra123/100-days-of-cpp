@@ -33,3 +33,5 @@ ew/delete, vectors)
 - Day 25: Completed study of DefaultParameters.
 
 - Day 33: Completed study of PointersBasic.
+
+- Day 45: Completed study of PointerExercises.
