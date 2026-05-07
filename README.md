@@ -35,3 +35,5 @@ ew/delete, vectors)
 - Day 33: Completed study of PointersBasic.
 
 - Day 45: Completed study of PointerExercises.
+
+- Day 46: Completed study of DynamicAllocation.
