@@ -37,3 +37,5 @@ ew/delete, vectors)
 - Day 45: Completed study of PointerExercises.
 
 - Day 46: Completed study of DynamicAllocation.
+
+- Day 49: Completed study of MemoryLeaks.
