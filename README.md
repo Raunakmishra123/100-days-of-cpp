@@ -39,3 +39,5 @@ ew/delete, vectors)
 - Day 46: Completed study of DynamicAllocation.
 
 - Day 49: Completed study of MemoryLeaks.
+
+- Day 59: Completed study of Encapsulation.
