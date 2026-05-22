@@ -41,3 +41,5 @@ ew/delete, vectors)
 - Day 49: Completed study of MemoryLeaks.
 
 - Day 59: Completed study of Encapsulation.
+
+- Day 61: Completed study of InheritanceBasic.
