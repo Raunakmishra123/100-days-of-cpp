@@ -43,3 +43,5 @@ ew/delete, vectors)
 - Day 59: Completed study of Encapsulation.
 
 - Day 61: Completed study of InheritanceBasic.
+
+- Day 62: Completed study of ProtectedAccess.
