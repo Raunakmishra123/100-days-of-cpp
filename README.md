@@ -45,3 +45,5 @@ ew/delete, vectors)
 - Day 61: Completed study of InheritanceBasic.
 
 - Day 62: Completed study of ProtectedAccess.
+
+- Day 64: Completed study of ConstructorChaining.
