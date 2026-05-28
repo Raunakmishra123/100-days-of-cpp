@@ -47,3 +47,5 @@ ew/delete, vectors)
 - Day 62: Completed study of ProtectedAccess.
 
 - Day 64: Completed study of ConstructorChaining.
+
+- Day 67: Completed study of VirtualFunctions.
