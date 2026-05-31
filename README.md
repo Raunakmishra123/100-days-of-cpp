@@ -49,3 +49,5 @@ ew/delete, vectors)
 - Day 64: Completed study of ConstructorChaining.
 
 - Day 67: Completed study of VirtualFunctions.
+
+- Day 70: Completed study of FriendClasses.
