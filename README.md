@@ -53,3 +53,5 @@ ew/delete, vectors)
 - Day 70: Completed study of FriendClasses.
 
 - Day 81: Completed study of ExceptionsBasic.
+
+- Day 82: Completed study of CustomExceptions.
