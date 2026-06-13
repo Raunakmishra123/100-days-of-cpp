@@ -55,3 +55,5 @@ ew/delete, vectors)
 - Day 81: Completed study of ExceptionsBasic.
 
 - Day 82: Completed study of CustomExceptions.
+
+- Day 83: Completed study of NamespaceBasic.
