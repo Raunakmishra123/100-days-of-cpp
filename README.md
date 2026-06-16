@@ -57,3 +57,5 @@ ew/delete, vectors)
 - Day 82: Completed study of CustomExceptions.
 
 - Day 83: Completed study of NamespaceBasic.
+
+- Day 86: Completed study of FunctionTemplates.
