@@ -59,3 +59,5 @@ ew/delete, vectors)
 - Day 83: Completed study of NamespaceBasic.
 
 - Day 86: Completed study of FunctionTemplates.
+
+- Day 97: Completed study of FileRead.
