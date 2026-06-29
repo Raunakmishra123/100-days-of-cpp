@@ -61,3 +61,5 @@ ew/delete, vectors)
 - Day 86: Completed study of FunctionTemplates.
 
 - Day 97: Completed study of FileRead.
+
+- Day 99: Completed study of TemplateSpecialization.
